@@ -1,0 +1,120 @@
+{
+  "note": "TTC/variable fonts excluded; all static TTF usable with Raylib LoadFontEx. Bebas Neue lives in english/ (shared between display and numerals).",
+  "licenses": "LICENSES.md",
+  "previews": [
+    "previews/anton_regular.png",
+    "previews/archivo_black_regular.png",
+    "previews/bangers_regular.png",
+    "previews/bebasneue_regular.png",
+    "previews/long_cang_regular.png",
+    "previews/lxgw_marker_gothic_regular.png",
+    "previews/ma_shan_zheng_regular.png",
+    "previews/numbers_sheet.png",
+    "previews/permanent_marker_regular.png",
+    "previews/zcool_kuaile_regular.png",
+    "previews/zcool_qingke_huangyou_regular.png"
+  ],
+  "render_guidelines": "typography_guide.md",
+  "recommendations": {
+    "A_p5r_comic": {
+      "chinese_title": "chinese/zcool_qingke_huangyou_regular.ttf",
+      "chinese_menu": "chinese/zcool_kuaile_regular.ttf",
+      "english_title": "english/anton_regular.ttf",
+      "numbers": "numbers/barlow_condensed_bold.ttf",
+      "sfx": "chinese/ma_shan_zheng_regular.ttf"
+    },
+    "B_marker": {
+      "chinese_title": "chinese/zcool_kuaile_regular.ttf",
+      "chinese_body": "chinese/lxgw_marker_gothic_regular.ttf",
+      "english": "english/bangers_regular.ttf",
+      "numbers": "english/bebasneue_regular.ttf",
+      "decoration": "chinese/long_cang_regular.ttf"
+    },
+    "C_poster": {
+      "chinese_title": "chinese/zcool_qingke_huangyou_regular.ttf",
+      "english_title": "english/archivo_black_regular.ttf",
+      "numbers": "numbers/barlow_condensed_black.ttf",
+      "accent": "handwritten/permanent_marker_regular.ttf"
+    }
+  },
+  "fonts": [
+    {
+      "path": "chinese/long_cang_regular.ttf",
+      "family": "Long Cang",
+      "style": "Regular",
+      "bytes": 5162508
+    },
+    {
+      "path": "chinese/lxgw_marker_gothic_regular.ttf",
+      "family": "LXGW Marker Gothic",
+      "style": "Regular",
+      "bytes": 3187360
+    },
+    {
+      "path": "chinese/ma_shan_zheng_regular.ttf",
+      "family": "Ma Shan Zheng",
+      "style": "Regular",
+      "bytes": 5857936
+    },
+    {
+      "path": "chinese/zcool_kuaile_regular.ttf",
+      "family": "ZCOOL KuaiLe",
+      "style": "Regular",
+      "bytes": 1514968
+    },
+    {
+      "path": "chinese/zcool_qingke_huangyou_regular.ttf",
+      "family": "ZCOOL QingKe HuangYou",
+      "style": "Regular",
+      "bytes": 8328684
+    },
+    {
+      "path": "english/anton_regular.ttf",
+      "family": "Anton",
+      "style": "Regular",
+      "bytes": 170812
+    },
+    {
+      "path": "english/archivo_black_regular.ttf",
+      "family": "Archivo Black",
+      "style": "Regular",
+      "bytes": 90988
+    },
+    {
+      "path": "english/bangers_regular.ttf",
+      "family": "Bangers",
+      "style": "Regular",
+      "bytes": 93148
+    },
+    {
+      "path": "english/bebasneue_regular.ttf",
+      "family": "Bebas Neue",
+      "style": "Regular",
+      "bytes": 61400
+    },
+    {
+      "path": "handwritten/permanent_marker_regular.ttf",
+      "family": "Permanent Marker",
+      "style": "Regular",
+      "bytes": 74632
+    },
+    {
+      "path": "numbers/barlow_condensed_black.ttf",
+      "family": "Barlow Condensed",
+      "style": "Black",
+      "bytes": 110828
+    },
+    {
+      "path": "numbers/barlow_condensed_bold.ttf",
+      "family": "Barlow Condensed",
+      "style": "Bold",
+      "bytes": 109912
+    },
+    {
+      "path": "numbers/barlow_condensed_medium.ttf",
+      "family": "Barlow Condensed",
+      "style": "Medium",
+      "bytes": 103360
+    }
+  ]
+}

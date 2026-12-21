@@ -1,0 +1,25 @@
+# 编译产物
+build/
+build-cmake/
+
+# macOS 调试符号
+*.dSYM/
+
+# 编辑器与系统垃圾
+.DS_Store
+
+# 本地构建、打包、测试数据和编辑器配置
+/build-*/
+/dist/
+/dist.zip
+/.vscode/
+__pycache__/
+*.pyc
+*.games
+*.sav
+.env
+.env.*
+
+# 本地参考资料，禁止随公开源码分发
+/references/
+/assets/art/characters/p5r_*
